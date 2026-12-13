@@ -25,7 +25,7 @@ public class Main {
                     runQuickSort();
                     break;
                 case "5":
-                    System.out.println("Choice 5 not implemented.");
+                    Performance.run();
                     break;
                 case "q":
                 case "Q":

@@ -1,7 +1,5 @@
 public class GenericSorting {
 
-    // ---------- n^2 sorts ----------
-
     // Selection sort: find the smallest item in the unsorted part and put it first.
     public static <T extends Comparable<T>> void selectionSort(T[] data) {
         for (int i = 0; i < data.length - 1; i++) {
@@ -25,8 +23,6 @@ public class GenericSorting {
             }
         }
     }
-
-    // ---------- n * log(n) sorts ----------
 
     // Quicksort: pick a pivot, smaller items go left, bigger go right, repeat on both parts.
     public static <T extends Comparable<T>> void quickSort(T[] data) {
@@ -90,7 +86,7 @@ public class GenericSorting {
         }
     }
 
-    // ---------- helper ----------
+    // helper
 
     private static <T> void swap(T[] data, int a, int b) {
         T temp = data[a];
